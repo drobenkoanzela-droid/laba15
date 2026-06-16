@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.block {
+  width: 120px;
+}
+
+.number {
+  background-color: #2196F3;
+  color: #fff;
+  font-size: 40px;
+  padding: 20px 0;
+}
+
+.label {
+  background-color: #e0e0e0;
+  color: #333;
+  font-size: 16px;
+  padding: 8px 0;
+}
